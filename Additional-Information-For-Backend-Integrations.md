@@ -36,7 +36,7 @@ var constructorio = new ConstructorIOClient({
 ```
 
 #### User information and details
-Information about the user will be passed with each request using the `user_parameters`. Here is an example request:
+Information about the user will be passed with each request using the `userParameters`. Here is an example request:
 
 ```javascript
 userParameters = {
