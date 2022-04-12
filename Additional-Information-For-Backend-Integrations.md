@@ -10,7 +10,7 @@ In summary, here are the fields that should be sent with all requests originatin
 * securityToken (**Mandatory**)
     * A unique string supplied by Constructor to be transmitted with requests originating from the backend. This value should be treated as sensitive information and never exposed client side.
 * serviceUrl (**Mandatory**)
-    * Requests must also be pinned to a single data center. In order to do this, we’ll provide a specific host which you’ll use to interact with Constructor’s API. That is, instead of sending all calls to the default, `https://ac.cnstrc.com`, an integration engineer will provide you with a replacement host such as `https://euwstro.cnstrc.com`.  Note, this does not apply to calls to update catalogs.
+    * Requests must also be pinned to a single data center. In order to do this, we’ll provide a specific host which you’ll use to interact with Constructor’s API. That is, all calls will be sent to https://[subdomain].cnstrc.com, where [subdomain] is a string that will be provided to you by your integrations engineer. Note, this does not apply to calls to update catalogs.
 * userParameters.userIp (**Mandatory**) 
     * Containing the IP of the origin request from the users browser.
 * userParameters.clientId & userParameters.sessionId (**Mandatory**)
@@ -31,7 +31,7 @@ var constructorio = new ConstructorIOClient({
     apiKey: 'YOUR API KEY',
     apiToken: 'YOUR API TOKEN',
     securityToken: 'YOUR SECURITY TOKEN',
-    serviceUrl: 'YOUR SERVICE URL ex: https://euwstro.cnstrc.com',
+    serviceUrl: 'https://[subdomain].cnstrc.com',
 });
 ```
 
