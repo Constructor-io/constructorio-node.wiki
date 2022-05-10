@@ -23,7 +23,7 @@ In summary, here are the fields that should be sent with all requests originatin
 ## Node Snippets
 
 #### Request service url & Constructor security token
-The request service url and Constructor security token are set during the instantiation of the Python client. Here's an example of how that looks like:
+The request service url and Constructor security token are set during the instantiation of the Node client. Here's an example of how that looks like:
 ```javascript
 const ConstructorIOClient = require('@constructor-io/constructorio-node');
 
