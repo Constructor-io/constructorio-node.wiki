@@ -20,7 +20,7 @@ In summary, here are the fields that should be sent with all requests originatin
 * userParameters.userId
     * A unique internal identifier for a logged-in customer
 
-## Python Snippets
+## Node Snippets
 
 #### Request service url & Constructor security token
 The request service url and Constructor security token are set during the instantiation of the Python client. Here's an example of how that looks like:
