@@ -42,7 +42,7 @@ Information about the user will be passed with each request using the `userParam
 userParameters = {
     'clientId': '5a23dd74-5672-4379-878c-9182912d2710',
     'sessionId': 2,
-    'userIp': '30.19.91.1', // The ip the request originated from
+    'userIp': '30.19.91.1', // The IP the request originated from
     'userAgent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/99.0.4844.84 Safari/537.36',
     'userId': 'user-id-1A8r9c663D7C',
 }
