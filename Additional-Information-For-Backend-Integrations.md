@@ -16,7 +16,7 @@ In summary, here are the fields that should be sent with all requests originatin
 * userParameters.clientId & userParameters.sessionId (**Mandatory**)
     * The client and session id parameters live in the browser's cookies and are sent along with all requests. You should be able to grab them from the `ConstructorioID_client_id` and `ConstructorioID_session_id` cookies, respectively
 * userParameters.userId (**Mandatory for logged-in users**) 
-    * A unique internal identifier for a logged-in user. Used for cross device personalization
+    * A unique internal identifier for a logged-in user. Used for cross device personalization.
 * userParameters.userAgent
     * Containing the User-Agent of the origin request from the users browser
 
